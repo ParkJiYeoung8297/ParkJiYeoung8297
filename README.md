@@ -1,8 +1,14 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=300&section=header&text=Park%20Jiyeong&fontSize=90" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=250&section=header&text=Park%20Jiyeong&fontSize=80" width="100%"/>
 </p>
 
 ## 안녕하세요 백엔드 개발자 박지영입니다.
+
+<a href="https://github.com/ParkJiYeoung8297/woowacourse-record">
+  <img width="100%"
+       alt="Recent Work — 우아한테크코스 8기 백엔드"
+       src="https://github.com/user-attachments/assets/5f645cb3-42a4-4c16-98bc-3d9ba794c063"/>
+</a>
 
 
 ## 📂 Profile
@@ -19,7 +25,11 @@
     <li>한국외국어대학교<br/>
     <b>컴퓨터공학과 / 산업경영공학과</b> (복수 전공)</li>
     <br>
-    <li><b>우아한 테크 코스 8기 - 웹 백엔드 (현재 진행중) </b> </li>
+    <li>
+      <a href="https://github.com/ParkJiYeoung8297/woowacourse-record">
+        <strong>우아한테크코스 8기 - 웹 백엔드 (현재 진행중)</strong>
+      </a>
+    </li>
   </ul>
 </div>
 
@@ -128,6 +138,7 @@
 
 | 프로젝트 | 분야 | 사용 기술 |  관련 링크  | 진행 현황 |
 |----------|--------|-----------|--------|------|
+| **RingOut: 도착해야 꺼지는 알람** | 웹 개발 | Spring Boot, MySQL, Docker, AWS | [깃허브](https://github.com/woowacourse-teams/2026-ringout)<br>[공식 사이트](https://www.ringout.my/) | 완료 |
 | **RealMatch: “브랜드·인플루언서 매칭 & 협업 플랫폼"** | 웹 개발  | Spring Boot, MySQL, AWS | [깃허브](https://github.com/RealMatchTeam/BE) |완료| 
 | **BeatBuddy: “음악 안에서 만나는 모든 좋은 순간"** | 웹 개발  | Spring Boot, MySQL, AWS | [웹 서비스](https://www.beatbuddy.world/) |완료| 
 | **ZzicGo: “찍고 가자!” — 오늘 하루의 인증 한 컷.** | 웹 개발<br>(개인 프로젝트) | Spring Boot, React, MySQL, AWS |[깃허브](https://github.com/ParkJiYeoung8297/ZzicGo)<br> [웹 서비스](https://zzicgo.com/) |진행중|
