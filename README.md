@@ -4,13 +4,6 @@
 
 ## 안녕하세요 백엔드 개발자 박지영입니다.
 
-<a href="https://github.com/ParkJiYeoung8297/woowacourse-record">
-  <img width="100%"
-       alt="Recent Work — 우아한테크코스 8기 백엔드"
-       src="https://github.com/user-attachments/assets/5f645cb3-42a4-4c16-98bc-3d9ba794c063"/>
-</a>
-
-
 ## 📂 Profile
 
 <div align="center">
